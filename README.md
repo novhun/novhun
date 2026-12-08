@@ -30,7 +30,7 @@
 ## 👨‍💻 About Me
 
 - 🇰🇭 Based in **Cambodia**
-- 💻 **Full Stack Developer** 
+- 💻 **Developer** 
 - ☁️ **DevOps & Automation** 
 - 🧠 Building SaaS systems, dashboards, and microservices
 - 🎯 **Goal:** Ship production-grade products fast and clean
